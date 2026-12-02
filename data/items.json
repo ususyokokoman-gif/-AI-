@@ -8,7 +8,7 @@
     "mission": "独立総合コンサルタントとしての能力と商品を育てながら、現在の中小企業支援と業務自動化へ即転用できるAI情報を優先する。",
     "sort": "newest_then_personalized"
   },
-  "updated_at": "2026-12-01T02:03:55.291644+00:00",
+  "updated_at": "2026-12-02T02:30:19.273882+00:00",
   "item_count": 13,
   "sources": [
     {
@@ -79,22 +79,22 @@
   ],
   "items": [
     {
-      "source_kind": "github_commit",
+      "source_kind": "github_release",
       "source_name": "openai/codex",
-      "title": "OpenAI Codex：公式情報が更新",
-      "summary": "Codex CLIとクラウド型コーディングエージェントの公式更新です。主な論点は、詳細は公式の更新内容で確認が必要です。",
+      "title": "OpenAI Codex：0.173.0",
+      "summary": "Codex CLIとクラウド型コーディングエージェントの公式更新です。主な論点は、権限・認証・サンドボックスなど安全性、エージェント実行・ツール連携・ワークフロー、対応モデル・コンテキスト・トークンに関する変更です。",
       "reason": "あなたへの使い道：Codexへ任せられる開発作業、承認方法、サンドボックス、並列実行の変化を把握できます。次にすること：検証用リポジトリで変更点を一つだけ再現し、採用可否を判断する。",
       "category": "AI開発エージェント",
       "tags": [
         "Codex",
         "開発自動化",
         "公式",
-        "公式更新"
+        "正式版"
       ],
-      "score": 98,
-      "published_at": "2026-12-01T00:40:48Z",
-      "url": "https://github.com/openai/codex/commit/8c04e2529c7793ab55d4d29457f2aef3fbdb4125",
-      "original_excerpt": "Support prepared creation of persisted threads (#64839)",
+      "score": 100,
+      "published_at": "2026-12-02T02:16:28Z",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.173.0",
+      "original_excerpt": "## New Features - Custom status lines can align items left, center, or right, or spread them across the terminal width. (#62569, #62637) - Terminal Markdown now renders multiline labels on Mermaid flowchart arrows, labeled underbraces in display equations, and `\\widetilde` over a single character. (…",
       "personalization_adjustment": 8,
       "personalization_matches": [
         "Codex・Claude Code等の開発AI",
@@ -109,7 +109,7 @@
     {
       "source_kind": "github_release",
       "source_name": "anthropics/claude-code",
-      "title": "Claude Code：v2.1.333",
+      "title": "Claude Code：v2.1.334",
       "summary": "Claude Codeの機能追加、修正、運用上の注意点に関する公式更新です。主な論点は、権限・認証・サンドボックスなど安全性、エージェント実行・ツール連携・ワークフロー、対応モデル・コンテキスト・トークンに関する変更です。",
       "reason": "あなたへの使い道：Codexとの役割分担、長時間タスク、権限管理、エージェント運用の改善判断に使えます。次にすること：現在の開発手順に影響する変更だけを確認し、既存フローをむやみに変えない。",
       "category": "AI開発エージェント",
@@ -120,25 +120,50 @@
         "正式版"
       ],
       "score": 100,
-      "published_at": "2026-11-30T22:30:49Z",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.333",
-      "original_excerpt": "## What's changed - Added REVIEW.md support to `/code-review`: local reviews now follow the root REVIEW.md on your repository's default branch - Added the ability for Claude to stop one running agent of a workflow while the others continue - Gateway: Added `error.details.error_code: spend_limit_reac…",
-      "personalization_adjustment": 15,
+      "published_at": "2026-12-01T22:12:28Z",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.334",
+      "original_excerpt": "## What's changed - Added a search box to `/model` when the list has more than 25 models, matching names and model IDs; press ↓ for `s` and number keys (anthropics/claude-code#99239) (anthropics/claude-code#107237) - Windows: Added `/desktop` and `claude --desktop` on Arm computers - Added an Auto-c…",
+      "personalization_adjustment": 13,
       "personalization_matches": [
-        "AIエージェント実装",
         "Codex・Claude Code等の開発AI",
-        "コード・設定・手順",
-        "一次情報"
+        "コード・設定・手順"
       ],
       "personalization_penalties": [],
-      "personalization_reason": "あなたとの一致：AIエージェント実装、Codex・Claude Code等の開発AI、コード・設定・手順、一次情報",
+      "personalization_reason": "あなたとの一致：Codex・Claude Code等の開発AI、コード・設定・手順",
+      "verdict": "最優先"
+    },
+    {
+      "source_kind": "github_release",
+      "source_name": "microsoft/playwright",
+      "title": "Playwright：v1.65.2",
+      "summary": "ブラウザ操作と自動テストの基盤であるPlaywrightの公式更新です。主な論点は、不具合修正・安定性に関する変更です。",
+      "reason": "あなたへの使い道：Garoonや各種Webサービスの操作検証、自動テスト、画面取得の安定性向上に使えます。次にすること：AI任せにする前に、固定手順をPlaywrightで再現可能にする。",
+      "category": "ブラウザ自動化",
+      "tags": [
+        "Playwright",
+        "ブラウザ自動化",
+        "テスト",
+        "正式版"
+      ],
+      "score": 100,
+      "published_at": "2026-12-01T19:43:07Z",
+      "url": "https://github.com/microsoft/playwright/releases/tag/v1.65.2",
+      "original_excerpt": "### Bug Fixes - #44468 chore(deps): bump dependencies with advisories",
+      "personalization_adjustment": 15,
+      "personalization_matches": [
+        "ブラウザ・業務自動化",
+        "Garoon・経営カルテ自動化",
+        "失敗・回避策"
+      ],
+      "personalization_penalties": [],
+      "personalization_reason": "あなたとの一致：ブラウザ・業務自動化、Garoon・経営カルテ自動化、失敗・回避策",
       "verdict": "最優先"
     },
     {
       "source_kind": "github_release",
       "source_name": "openai/openai-agents-python",
-      "title": "OpenAI Agents SDK：v0.26.1",
-      "summary": "OpenAI公式のエージェント開発SDKに関する更新です。主な論点は、エージェント実行・ツール連携・ワークフロー、対応モデル・コンテキスト・トークン、RAG・文書検索・知識活用に関する変更です。",
+      "title": "OpenAI Agents SDK：v0.26.2",
+      "summary": "OpenAI公式のエージェント開発SDKに関する更新です。主な論点は、権限・認証・サンドボックスなど安全性、エージェント実行・ツール連携・ワークフロー、対応モデル・コンテキスト・トークンに関する変更です。",
       "reason": "あなたへの使い道：複数エージェント、ツール実行、引き継ぎ、監視を業務システムへ組み込む判断材料になります。次にすること：LINE会員基盤や内部支援ツールへ直結する機能だけをサンプルで検証する。",
       "category": "AIエージェント",
       "tags": [
@@ -148,25 +173,48 @@
         "正式版"
       ],
       "score": 100,
-      "published_at": "2026-11-30T18:53:08Z",
-      "url": "https://github.com/openai/openai-agents-python/releases/tag/v0.26.1",
-      "original_excerpt": "## [0.26.1](https://github.com/openai/openai-agents-python/compare/v0.26.0...v0.26.1) (2026-11-30) ### Bug Fixes * **deps:** update httpx2 requirement from &gt;=2.16.0 to &gt;=2.16.2 in /examples/realtime/twilio ([#6196](https://github.com/openai/openai-agents-python/issues/6196)) ([cd68216](https:/…",
+      "published_at": "2026-12-01T18:40:44Z",
+      "url": "https://github.com/openai/openai-agents-python/releases/tag/v0.26.2",
+      "original_excerpt": "## Special thanks Thanks to **Luca Franco** for disclosing the risk of running a previously rejected tool call after a change to the tool's approval default. [Original report](https://github.com/openai/openai-agents-python/issues/6072) · [Python fix](https://github.com/openai/openai-agents-python/pu…",
       "personalization_adjustment": 15,
       "personalization_matches": [
         "AIエージェント実装",
         "Codex・Claude Code等の開発AI",
-        "文字起こし・文書整理・RAG",
-        "コード・設定・手順",
         "失敗・回避策"
       ],
       "personalization_penalties": [],
-      "personalization_reason": "あなたとの一致：AIエージェント実装、Codex・Claude Code等の開発AI、文字起こし・文書整理・RAG、コード・設定・手順、失敗・回避策",
+      "personalization_reason": "あなたとの一致：AIエージェント実装、Codex・Claude Code等の開発AI、失敗・回避策",
       "verdict": "最優先"
     },
     {
       "source_kind": "github_release",
+      "source_name": "langchain-ai/langgraph",
+      "title": "LangGraph：langgraph==1.2.25",
+      "summary": "状態を持つ複数工程のAIエージェントを構築するLangGraphの更新です。主な論点は、エージェント実行・ツール連携・ワークフロー、不具合修正・安定性に関する変更です。",
+      "reason": "あなたへの使い道：相談整理、調査、反証、提案、レビューを段階化した支援フローの設計に使えます。次にすること：分岐と再試行が必要な案件だけで小さく試す。",
+      "category": "AIエージェント",
+      "tags": [
+        "LangGraph",
+        "エージェント設計",
+        "ワークフロー",
+        "正式版"
+      ],
+      "score": 89,
+      "published_at": "2026-12-01T15:43:20Z",
+      "url": "https://github.com/langchain-ai/langgraph/releases/tag/1.2.25",
+      "original_excerpt": "Changes since 1.2.24 * release(langgraph): 1.2.25 (#9968) * fix(langgraph): give add_messages writes and StateGraph input message ids before they are saved (#9772) * fix(langgraph): stream tool events live with stream_mode=\"tools\" alone (#9779) * fix(langgraph): add \"tools\" to the public `StreamMode…",
+      "personalization_adjustment": 6,
+      "personalization_matches": [
+        "一次情報"
+      ],
+      "personalization_penalties": [],
+      "personalization_reason": "あなたとの一致：一次情報",
+      "verdict": "読む価値あり"
+    },
+    {
+      "source_kind": "github_release",
       "source_name": "n8n-io/n8n",
-      "title": "n8n：stable",
+      "title": "n8n：n8n@2.49.9",
       "summary": "ノーコード・ローコードで業務フローを自動化するn8nの更新です。主な論点は、権限・認証・サンドボックスなど安全性、対応モデル・コンテキスト・トークン、速度・メモリ・処理性能に関する変更です。",
       "reason": "あなたへの使い道：メール、表計算、Web API、AIをつなぎ、中小企業の定型業務を自動化できます。次にすること：実案件の一工程だけを自動化し、削減時間とエラー率を測る。",
       "category": "業務自動化",
@@ -177,8 +225,8 @@
         "正式版"
       ],
       "score": 100,
-      "published_at": "2026-11-30T08:18:27Z",
-      "url": "https://github.com/n8n-io/n8n/releases/tag/stable",
+      "published_at": "2026-11-30T08:18:25Z",
+      "url": "https://github.com/n8n-io/n8n/releases/tag/n8n%402.49.9",
       "original_excerpt": "## [2.49.9](https://github.com/n8n-io/n8n/compare/n8n@2.49.8...n8n@2.49.9) (2026-11-30) ### Bug Fixes * **core:** Ask the caller to reconnect when the OAuth2 refresh token is rejected ([#45454](https://github.com/n8n-io/n8n/issues/45454)) ([f243df4](https://github.com/n8n-io/n8n/commit/f243df40d233a…",
       "personalization_adjustment": 15,
       "personalization_matches": [
@@ -273,31 +321,6 @@
     },
     {
       "source_kind": "github_release",
-      "source_name": "langchain-ai/langgraph",
-      "title": "LangGraph：langgraph-cli==0.4.44",
-      "summary": "状態を持つ複数工程のAIエージェントを構築するLangGraphの更新です。主な論点は、権限・認証・サンドボックスなど安全性、不具合修正・安定性に関する変更です。",
-      "reason": "あなたへの使い道：相談整理、調査、反証、提案、レビューを段階化した支援フローの設計に使えます。次にすること：分岐と再試行が必要な案件だけで小さく試す。",
-      "category": "AIエージェント",
-      "tags": [
-        "LangGraph",
-        "エージェント設計",
-        "ワークフロー",
-        "正式版"
-      ],
-      "score": 87,
-      "published_at": "2026-11-25T20:52:34Z",
-      "url": "https://github.com/langchain-ai/langgraph/releases/tag/cli%3D%3D0.4.44",
-      "original_excerpt": "Changes since cli==0.4.43 * feat(cli): add url to deploy list --json (#9793) * release(cli): 0.4.44 (#9794) * fix(cli): omit an empty secrets list when updating a deployment (#9737) * chore(deps): bump opentelemetry-api from 1.45.1 to 1.45.2 in /libs/cli (#9695) * feat(cli): deploy to BYOC data plan…",
-      "personalization_adjustment": 6,
-      "personalization_matches": [
-        "一次情報"
-      ],
-      "personalization_penalties": [],
-      "personalization_reason": "あなたとの一致：一次情報",
-      "verdict": "読む価値あり"
-    },
-    {
-      "source_kind": "github_release",
       "source_name": "google-gemini/gemini-cli",
       "title": "Gemini CLI：Release v0.71.1",
       "summary": "Google公式のGemini CLIに関する機能追加と修正です。主な論点は、対応モデル・コンテキスト・トークン、不具合修正・安定性に関する変更です。",
@@ -364,7 +387,7 @@
         "公式",
         "公式更新"
       ],
-      "score": 89,
+      "score": 88,
       "published_at": "2026-11-16T21:48:42Z",
       "url": "https://github.com/openai/openai-cookbook/commit/dfd760b4de0bd175b51ad05b9b5260c36dfea09c",
       "original_excerpt": "Add space below the failed lookup audio player (#3323)",
@@ -375,33 +398,6 @@
       "personalization_penalties": [],
       "personalization_reason": "あなたとの一致：コード・設定・手順",
       "verdict": "読む価値あり"
-    },
-    {
-      "source_kind": "github_release",
-      "source_name": "microsoft/playwright",
-      "title": "Playwright：v1.65.1",
-      "summary": "ブラウザ操作と自動テストの基盤であるPlaywrightの公式更新です。主な論点は、ブラウザ操作・自動テスト、不具合修正・安定性に関する変更です。",
-      "reason": "あなたへの使い道：Garoonや各種Webサービスの操作検証、自動テスト、画面取得の安定性向上に使えます。次にすること：AI任せにする前に、固定手順をPlaywrightで再現可能にする。",
-      "category": "ブラウザ自動化",
-      "tags": [
-        "Playwright",
-        "ブラウザ自動化",
-        "テスト",
-        "正式版"
-      ],
-      "score": 97,
-      "published_at": "2026-11-13T21:46:58Z",
-      "url": "https://github.com/microsoft/playwright/releases/tag/v1.65.1",
-      "original_excerpt": "### Bug Fixes - #43936 [Regression]: decorated class with a static field fails to load in 1.65 (\"_initClass is not a function\") with useDefineForClassFields: false - #43934 [Bug]: Test locations are one column off under Bun 1.4.4+ ### Browser Versions - Chromium 159.0.8154.6 - Mozilla Firefox 159.0 …",
-      "personalization_adjustment": 15,
-      "personalization_matches": [
-        "ブラウザ・業務自動化",
-        "Garoon・経営カルテ自動化",
-        "失敗・回避策"
-      ],
-      "personalization_penalties": [],
-      "personalization_reason": "あなたとの一致：ブラウザ・業務自動化、Garoon・経営カルテ自動化、失敗・回避策",
-      "verdict": "最優先"
     },
     {
       "source_kind": "github_commit",
