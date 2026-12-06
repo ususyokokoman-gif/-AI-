@@ -8,7 +8,7 @@
     "mission": "独立総合コンサルタントとしての能力と商品を育てながら、現在の中小企業支援と業務自動化へ即転用できるAI情報を優先する。",
     "sort": "newest_then_personalized"
   },
-  "updated_at": "2026-12-06T07:33:20.222707+00:00",
+  "updated_at": "2026-12-06T20:31:20.448072+00:00",
   "item_count": 12,
   "sources": [
     {
@@ -82,7 +82,7 @@
       "source_kind": "github_commit",
       "source_name": "openai/codex",
       "title": "OpenAI Codex：公式情報が更新",
-      "summary": "Codex CLIとクラウド型コーディングエージェントの公式更新です。主な論点は、実装例・ガイド・ドキュメントに関する変更です。",
+      "summary": "Codex CLIとクラウド型コーディングエージェントの公式更新です。主な論点は、詳細は公式の更新内容で確認が必要です。",
       "reason": "あなたへの使い道：Codexへ任せられる開発作業、承認方法、サンドボックス、並列実行の変化を把握できます。次にすること：検証用リポジトリで変更点を一つだけ再現し、採用可否を判断する。",
       "category": "AI開発エージェント",
       "tags": [
@@ -92,9 +92,9 @@
         "公式更新"
       ],
       "score": 98,
-      "published_at": "2026-12-06T05:46:28Z",
-      "url": "https://github.com/openai/codex/commit/4a7cc49a2350e06aed1fcda8125a043bc18ed36b",
-      "original_excerpt": "Make the settings update example task-specific (#65982)",
+      "published_at": "2026-12-06T20:27:14Z",
+      "url": "https://github.com/openai/codex/commit/41d73c61e13f2397a2bd3f9af5533ca3c943e435",
+      "original_excerpt": "Reduce rendering work for TUI patch previews (#66060)",
       "personalization_adjustment": 8,
       "personalization_matches": [
         "Codex・Claude Code等の開発AI",
@@ -224,7 +224,7 @@
         "自動化",
         "正式版"
       ],
-      "score": 98,
+      "score": 96,
       "published_at": "2026-12-02T14:40:52Z",
       "url": "https://github.com/browser-use/browser-use/releases/tag/1.0.11",
       "original_excerpt": "## What's Changed * Use browser-harness 0.1.14: captcha in CLI and MCP by @gregpr07 in https://github.com/browser-use/browser-use/pull/6434 * One Browser Use: --mcp is browser_exec, captcha events in CLI and MCP by @gregpr07 in https://github.com/browser-use/browser-use/pull/6419 * One CLI: use harn…",
