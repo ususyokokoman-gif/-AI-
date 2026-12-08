@@ -8,7 +8,7 @@
     "mission": "独立総合コンサルタントとしての能力と商品を育てながら、現在の中小企業支援と業務自動化へ即転用できるAI情報を優先する。",
     "sort": "newest_then_personalized"
   },
-  "updated_at": "2026-12-08T01:59:58.249486+00:00",
+  "updated_at": "2026-12-08T18:27:05.132425+00:00",
   "item_count": 12,
   "sources": [
     {
@@ -82,7 +82,7 @@
       "source_kind": "github_commit",
       "source_name": "openai/codex",
       "title": "OpenAI Codex：公式情報が更新",
-      "summary": "Codex CLIとクラウド型コーディングエージェントの公式更新です。主な論点は、詳細は公式の更新内容で確認が必要です。",
+      "summary": "Codex CLIとクラウド型コーディングエージェントの公式更新です。主な論点は、権限・認証・サンドボックスなど安全性に関する変更です。",
       "reason": "あなたへの使い道：Codexへ任せられる開発作業、承認方法、サンドボックス、並列実行の変化を把握できます。次にすること：検証用リポジトリで変更点を一つだけ再現し、採用可否を判断する。",
       "category": "AI開発エージェント",
       "tags": [
@@ -91,19 +91,20 @@
         "公式",
         "公式更新"
       ],
-      "score": 98,
-      "published_at": "2026-12-08T01:36:42Z",
-      "url": "https://github.com/openai/codex/commit/cf3c50ff40c12d479c23adcc8b6210b70cd5f036",
-      "original_excerpt": "Open archived Cloud conversations in read-only mode (#66274)",
-      "personalization_adjustment": 8,
+      "score": 100,
+      "published_at": "2026-12-08T17:36:39Z",
+      "url": "https://github.com/openai/codex/commit/0078bdfe14582e0648eafc0fdf27b0d968d5cfb1",
+      "original_excerpt": "Log sandbox helper root alias normalization time on Windows (#66457)",
+      "personalization_adjustment": 14,
       "personalization_matches": [
         "Codex・Claude Code等の開発AI",
+        "検証・証拠・安全性",
         "コード・設定・手順"
       ],
       "personalization_penalties": [
         "求人・イベント告知"
       ],
-      "personalization_reason": "あなたとの一致：Codex・Claude Code等の開発AI、コード・設定・手順",
+      "personalization_reason": "あなたとの一致：Codex・Claude Code等の開発AI、検証・証拠・安全性、コード・設定・手順",
       "verdict": "最優先"
     },
     {
@@ -252,7 +253,7 @@
         "機密情報",
         "正式版"
       ],
-      "score": 98,
+      "score": 96,
       "published_at": "2026-12-04T03:20:31Z",
       "url": "https://github.com/ollama/ollama/releases/tag/v0.40.21",
       "original_excerpt": "## Qwen4-35B-A3B Alibaba's new Qwen4-35B-A3B is now available. <img width=\"5400\" height=\"3600\" alt=\"image\" src=\"https://github.com/user-attachments/assets/fe42b0b2-1f65-43e9-ab1e-0030bd3a13d6\" /> ## What's Changed * build: add sm120 to cuda woa preset by @sarahwu185 in https://github.com/ollama/olla…",
