@@ -8,7 +8,7 @@
     "mission": "独立総合コンサルタントとしての能力と商品を育てながら、現在の中小企業支援と業務自動化へ即転用できるAI情報を優先する。",
     "sort": "newest_then_personalized"
   },
-  "updated_at": "2026-12-13T04:26:20.163424+00:00",
+  "updated_at": "2026-12-13T21:36:51.573743+00:00",
   "item_count": 13,
   "sources": [
     {
@@ -332,7 +332,7 @@
         "公式",
         "公式更新"
       ],
-      "score": 96,
+      "score": 94,
       "published_at": "2026-12-09T16:30:25Z",
       "url": "https://github.com/anthropics/claude-cookbooks/commit/5484c267fba9131143ec5490643ad424faba18b4",
       "original_excerpt": "feat: add PR review cookbooks for the Agent SDK and Managed Agents (#1011)",
@@ -343,7 +343,7 @@
       ],
       "personalization_penalties": [],
       "personalization_reason": "あなたとの一致：AIエージェント実装、コード・設定・手順",
-      "verdict": "最優先"
+      "verdict": "読む価値あり"
     },
     {
       "source_kind": "github_release",
@@ -412,7 +412,7 @@
         "機密情報",
         "正式版"
       ],
-      "score": 100,
+      "score": 98,
       "published_at": "2026-12-05T16:41:42Z",
       "url": "https://github.com/ollama/ollama/releases/tag/v0.40.22",
       "original_excerpt": "## Conversation paging Ollama's MLX runtime now pages inactive conversations to disk and restores them when you come back. Returning to a long chat after the model was unloaded, another model was used, or Ollama restarted, picks up from the last saved checkpoint instead of reprocessing the prompt. P…",
