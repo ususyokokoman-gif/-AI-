@@ -8,7 +8,7 @@
     "mission": "独立総合コンサルタントとしての能力と商品を育てながら、現在の中小企業支援と業務自動化へ即転用できるAI情報を優先する。",
     "sort": "newest_then_personalized"
   },
-  "updated_at": "2026-12-15T13:56:44.722713+00:00",
+  "updated_at": "2026-12-16T08:34:16.097880+00:00",
   "item_count": 13,
   "sources": [
     {
@@ -82,7 +82,7 @@
       "source_kind": "github_release",
       "source_name": "n8n-io/n8n",
       "title": "n8n：v2",
-      "summary": "ノーコード・ローコードで業務フローを自動化するn8nの更新です。主な論点は、権限・認証・サンドボックスなど安全性、対応モデル・コンテキスト・トークン、不具合修正・安定性に関する変更です。",
+      "summary": "ノーコード・ローコードで業務フローを自動化するn8nの更新です。主な論点は、エージェント実行・ツール連携・ワークフロー、不具合修正・安定性、実装例・ガイド・ドキュメントに関する変更です。",
       "reason": "あなたへの使い道：メール、表計算、Web API、AIをつなぎ、中小企業の定型業務を自動化できます。次にすること：実案件の一工程だけを自動化し、削減時間とエラー率を測る。",
       "category": "業務自動化",
       "tags": [
@@ -92,48 +92,80 @@
         "正式版"
       ],
       "score": 100,
-      "published_at": "2026-12-15T08:37:20Z",
+      "published_at": "2026-12-16T08:20:54Z",
       "url": "https://github.com/n8n-io/n8n/releases/tag/v2",
-      "original_excerpt": "## [2.50.12](https://github.com/n8n-io/n8n/compare/n8n@2.50.11...n8n@2.50.12) (2026-12-15) ### Bug Fixes * **core:** Let the verified Brave Search package install again ([#47434](https://github.com/n8n-io/n8n/issues/47434)) ([66ef7ec](https://github.com/n8n-io/n8n/commit/66ef7ec3f1c19708c91eac4fd781…",
+      "original_excerpt": "## [2.50.13](https://github.com/n8n-io/n8n/compare/n8n@2.50.12...n8n@2.50.13) (2026-12-16) ### Bug Fixes * **core:** Keep a waiting sub-workflow's binary data readable ([#47711](https://github.com/n8n-io/n8n/issues/47711)) ([36c7f53](https://github.com/n8n-io/n8n/commit/36c7f535d0159f4c29c5947439659…",
       "personalization_adjustment": 15,
       "personalization_matches": [
+        "AIエージェント実装",
         "中小企業支援・コンサル商品化",
         "ブラウザ・業務自動化",
         "失敗・回避策"
       ],
       "personalization_penalties": [],
-      "personalization_reason": "あなたとの一致：中小企業支援・コンサル商品化、ブラウザ・業務自動化、失敗・回避策",
+      "personalization_reason": "あなたとの一致：AIエージェント実装、中小企業支援・コンサル商品化、ブラウザ・業務自動化、失敗・回避策",
       "verdict": "最優先"
     },
     {
       "source_kind": "github_release",
-      "source_name": "langchain-ai/langgraph",
-      "title": "LangGraph：langgraph-checkpoint-conformance==0.0.3",
-      "summary": "状態を持つ複数工程のAIエージェントを構築するLangGraphの更新です。主な論点は、詳細は公式の更新内容で確認が必要です。",
-      "reason": "あなたへの使い道：相談整理、調査、反証、提案、レビューを段階化した支援フローの設計に使えます。次にすること：分岐と再試行が必要な案件だけで小さく試す。",
-      "category": "AIエージェント",
+      "source_name": "openai/codex",
+      "title": "OpenAI Codex：0.178.0",
+      "summary": "Codex CLIとクラウド型コーディングエージェントの公式更新です。主な論点は、権限・認証・サンドボックスなど安全性、エージェント実行・ツール連携・ワークフロー、対応モデル・コンテキスト・トークンに関する変更です。",
+      "reason": "あなたへの使い道：Codexへ任せられる開発作業、承認方法、サンドボックス、並列実行の変化を把握できます。次にすること：検証用リポジトリで変更点を一つだけ再現し、採用可否を判断する。",
+      "category": "AI開発エージェント",
       "tags": [
-        "LangGraph",
-        "エージェント設計",
-        "ワークフロー",
+        "Codex",
+        "開発自動化",
+        "公式",
         "正式版"
       ],
-      "score": 89,
-      "published_at": "2026-12-14T23:05:17Z",
-      "url": "https://github.com/langchain-ai/langgraph/releases/tag/checkpointconformance%3D%3D0.0.3",
-      "original_excerpt": "Initial release",
-      "personalization_adjustment": 6,
+      "score": 100,
+      "published_at": "2026-12-15T22:13:51Z",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.178.0",
+      "original_excerpt": "## New Features - New chats default to GPT-6.3 Astra for eligible consumer and business accounts with no model configured. Choose **Try in this thread** to switch without changing your saved default. (#67276, #67370, #67380) - In supported chats, run `/goal` on its own, then send your task. Use `/pe…",
+      "personalization_adjustment": 8,
       "personalization_matches": [
+        "Codex・Claude Code等の開発AI",
+        "コード・設定・手順"
+      ],
+      "personalization_penalties": [
+        "求人・イベント告知"
+      ],
+      "personalization_reason": "あなたとの一致：Codex・Claude Code等の開発AI、コード・設定・手順",
+      "verdict": "最優先"
+    },
+    {
+      "source_kind": "github_release",
+      "source_name": "google-gemini/gemini-cli",
+      "title": "Gemini CLI：Release v0.74.0",
+      "summary": "Google公式のGemini CLIに関する機能追加と修正です。主な論点は、権限・認証・サンドボックスなど安全性、対応モデル・コンテキスト・トークン、RAG・文書検索・知識活用に関する変更です。",
+      "reason": "あなたへの使い道：Codex・Claude Code以外の選択肢として、長い文脈やGoogle連携を検証できます。次にすること：無料枠や既存Google環境で代替価値が出る作業だけを小さく試す。",
+      "category": "AI開発エージェント",
+      "tags": [
+        "Gemini CLI",
+        "開発自動化",
+        "公式",
+        "正式版"
+      ],
+      "score": 100,
+      "published_at": "2026-12-15T21:16:30Z",
+      "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.74.0",
+      "original_excerpt": "## What's Changed * fix(core): add a time limit to web search and stop retries on abort by @sanvisasanapuri in https://github.com/google-gemini/gemini-cli/pull/30415 * refactor(docker): ship bundled CLI on clean multi-stage Node 22 runtime by @DavidAPierce in https://github.com/google-gemini/gemini-…",
+      "personalization_adjustment": 15,
+      "personalization_matches": [
+        "Codex・Claude Code等の開発AI",
+        "文字起こし・文書整理・RAG",
+        "コード・設定・手順",
         "一次情報"
       ],
       "personalization_penalties": [],
-      "personalization_reason": "あなたとの一致：一次情報",
-      "verdict": "読む価値あり"
+      "personalization_reason": "あなたとの一致：Codex・Claude Code等の開発AI、文字起こし・文書整理・RAG、コード・設定・手順、一次情報",
+      "verdict": "最優先"
     },
     {
       "source_kind": "github_release",
       "source_name": "anthropics/claude-code",
-      "title": "Claude Code：v2.1.347",
+      "title": "Claude Code：v2.1.348",
       "summary": "Claude Codeの機能追加、修正、運用上の注意点に関する公式更新です。主な論点は、権限・認証・サンドボックスなど安全性、エージェント実行・ツール連携・ワークフロー、対応モデル・コンテキスト・トークンに関する変更です。",
       "reason": "あなたへの使い道：Codexとの役割分担、長時間タスク、権限管理、エージェント運用の改善判断に使えます。次にすること：現在の開発手順に影響する変更だけを確認し、既存フローをむやみに変えない。",
       "category": "AI開発エージェント",
@@ -144,47 +176,69 @@
         "正式版"
       ],
       "score": 100,
-      "published_at": "2026-12-14T19:55:28Z",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.347",
-      "original_excerpt": "## What's changed - Added `/eval-builder` (beta on paid Claude plans) to test `/code-review` on your past pull requests and see if a `REVIEW.md` change helps - Added a prompt to allow an action that auto mode blocked, shown when Claude stops without it. For a command in the terminal, press `ctrl+x y…",
-      "personalization_adjustment": 15,
+      "published_at": "2026-12-15T20:07:02Z",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.348",
+      "original_excerpt": "## What's changed - Added `attachments` to the input of `UserPromptSubmit` hooks: the images and documents sent with the prompt, with a file path for each image - Added keys to select text and open links in fullscreen mode: `Shift+Left` at an empty prompt shows a cursor to select from, and `Ctrl+]` …",
+      "personalization_adjustment": 13,
       "personalization_matches": [
         "Codex・Claude Code等の開発AI",
-        "検証・証拠・安全性",
         "コード・設定・手順"
       ],
       "personalization_penalties": [],
-      "personalization_reason": "あなたとの一致：Codex・Claude Code等の開発AI、検証・証拠・安全性、コード・設定・手順",
+      "personalization_reason": "あなたとの一致：Codex・Claude Code等の開発AI、コード・設定・手順",
+      "verdict": "最優先"
+    },
+    {
+      "source_kind": "github_commit",
+      "source_name": "anthropics/anthropic-cookbook",
+      "title": "Anthropic Cookbook：公式情報が更新",
+      "summary": "Claudeを業務やシステムへ組み込む公式実装例の更新です。主な論点は、エージェント実行・ツール連携・ワークフロー、実装例・ガイド・ドキュメントに関する変更です。",
+      "reason": "あなたへの使い道：Claude API、ツール利用、長文処理、評価設計の具体例を確認できます。次にすること：OpenAI側の実装例と比較し、モデル依存を避けられる設計を選ぶ。",
+      "category": "実装例・ノウハウ",
+      "tags": [
+        "Claude",
+        "実装例",
+        "公式",
+        "公式更新"
+      ],
+      "score": 96,
+      "published_at": "2026-12-15T18:39:55Z",
+      "url": "https://github.com/anthropics/claude-cookbooks/commit/6456e20168a6041444f863c702f8b742497b27a1",
+      "original_excerpt": "docs: update PR review notebooks and require claude-agent-sdk 0.2.192 (#1022)",
+      "personalization_adjustment": 12,
+      "personalization_matches": [
+        "AIエージェント実装",
+        "コード・設定・手順"
+      ],
+      "personalization_penalties": [],
+      "personalization_reason": "あなたとの一致：AIエージェント実装、コード・設定・手順",
       "verdict": "最優先"
     },
     {
       "source_kind": "github_release",
-      "source_name": "openai/codex",
-      "title": "OpenAI Codex：0.177.4",
-      "summary": "Codex CLIとクラウド型コーディングエージェントの公式更新です。主な論点は、詳細は公式の更新内容で確認が必要です。",
-      "reason": "あなたへの使い道：Codexへ任せられる開発作業、承認方法、サンドボックス、並列実行の変化を把握できます。次にすること：検証用リポジトリで変更点を一つだけ再現し、採用可否を判断する。",
-      "category": "AI開発エージェント",
+      "source_name": "langchain-ai/langgraph",
+      "title": "LangGraph：langgraph-cli==0.5.2",
+      "summary": "状態を持つ複数工程のAIエージェントを構築するLangGraphの更新です。主な論点は、不具合修正・安定性、実装例・ガイド・ドキュメントに関する変更です。",
+      "reason": "あなたへの使い道：相談整理、調査、反証、提案、レビューを段階化した支援フローの設計に使えます。次にすること：分岐と再試行が必要な案件だけで小さく試す。",
+      "category": "AIエージェント",
       "tags": [
-        "Codex",
-        "開発自動化",
-        "公式",
+        "LangGraph",
+        "エージェント設計",
+        "ワークフロー",
         "正式版"
       ],
-      "score": 100,
-      "published_at": "2026-12-12T21:59:07Z",
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.177.4",
-      "original_excerpt": "## Changelog Full Changelog: https://github.com/openai/codex/compare/rust-v0.177.3...rust-v0.177.4",
-      "personalization_adjustment": 10,
+      "score": 92,
+      "published_at": "2026-12-15T17:57:10Z",
+      "url": "https://github.com/langchain-ai/langgraph/releases/tag/cli%3D%3D0.5.2",
+      "original_excerpt": "Changes since cli==0.5.1 * release(cli): 0.5.2 (#10190) * fix(cli): patch minimatch in JavaScript examples (#10178) * chore(cli): add deprecation warning for`langgraph up` and billing notice (#10110)",
+      "personalization_adjustment": 9,
       "personalization_matches": [
-        "Codex・Claude Code等の開発AI",
         "コード・設定・手順",
         "一次情報"
       ],
-      "personalization_penalties": [
-        "求人・イベント告知"
-      ],
-      "personalization_reason": "あなたとの一致：Codex・Claude Code等の開発AI、コード・設定・手順、一次情報",
-      "verdict": "最優先"
+      "personalization_penalties": [],
+      "personalization_reason": "あなたとの一致：コード・設定・手順、一次情報",
+      "verdict": "読む価値あり"
     },
     {
       "source_kind": "github_commit",
@@ -199,7 +253,7 @@
         "公式",
         "公式更新"
       ],
-      "score": 93,
+      "score": 91,
       "published_at": "2026-12-11T23:59:34Z",
       "url": "https://github.com/openai/openai-cookbook/commit/70ddb44b10ae224e8ae03e4c8a046c41957a7462",
       "original_excerpt": "docs(audio): Publish the voice tuning notebook at the existing blog URL (#3431)",
@@ -316,60 +370,6 @@
       ],
       "personalization_penalties": [],
       "personalization_reason": "あなたとの一致：AIエージェント実装、Codex・Claude Code等の開発AI、失敗・回避策",
-      "verdict": "最優先"
-    },
-    {
-      "source_kind": "github_commit",
-      "source_name": "anthropics/anthropic-cookbook",
-      "title": "Anthropic Cookbook：公式情報が更新",
-      "summary": "Claudeを業務やシステムへ組み込む公式実装例の更新です。主な論点は、エージェント実行・ツール連携・ワークフロー、実装例・ガイド・ドキュメントに関する変更です。",
-      "reason": "あなたへの使い道：Claude API、ツール利用、長文処理、評価設計の具体例を確認できます。次にすること：OpenAI側の実装例と比較し、モデル依存を避けられる設計を選ぶ。",
-      "category": "実装例・ノウハウ",
-      "tags": [
-        "Claude",
-        "実装例",
-        "公式",
-        "公式更新"
-      ],
-      "score": 94,
-      "published_at": "2026-12-09T16:30:25Z",
-      "url": "https://github.com/anthropics/claude-cookbooks/commit/5484c267fba9131143ec5490643ad424faba18b4",
-      "original_excerpt": "feat: add PR review cookbooks for the Agent SDK and Managed Agents (#1011)",
-      "personalization_adjustment": 12,
-      "personalization_matches": [
-        "AIエージェント実装",
-        "コード・設定・手順"
-      ],
-      "personalization_penalties": [],
-      "personalization_reason": "あなたとの一致：AIエージェント実装、コード・設定・手順",
-      "verdict": "読む価値あり"
-    },
-    {
-      "source_kind": "github_release",
-      "source_name": "google-gemini/gemini-cli",
-      "title": "Gemini CLI：Release v0.73.0",
-      "summary": "Google公式のGemini CLIに関する機能追加と修正です。主な論点は、権限・認証・サンドボックスなど安全性、対応モデル・コンテキスト・トークン、MCP・外部サービス連携に関する変更です。",
-      "reason": "あなたへの使い道：Codex・Claude Code以外の選択肢として、長い文脈やGoogle連携を検証できます。次にすること：無料枠や既存Google環境で代替価値が出る作業だけを小さく試す。",
-      "category": "AI開発エージェント",
-      "tags": [
-        "Gemini CLI",
-        "開発自動化",
-        "公式",
-        "正式版"
-      ],
-      "score": 100,
-      "published_at": "2026-12-08T22:45:44Z",
-      "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0",
-      "original_excerpt": "## What's Changed * Changelog for v0.71.0 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/30426 * chore(release): bump version to 0.73.0-nightly.20261123.gaafdfdfb5 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/30428 * fix(core): quote IDE CLI comm…",
-      "personalization_adjustment": 15,
-      "personalization_matches": [
-        "AIエージェント実装",
-        "Codex・Claude Code等の開発AI",
-        "コード・設定・手順",
-        "一次情報"
-      ],
-      "personalization_penalties": [],
-      "personalization_reason": "あなたとの一致：AIエージェント実装、Codex・Claude Code等の開発AI、コード・設定・手順、一次情報",
       "verdict": "最優先"
     },
     {
