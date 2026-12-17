@@ -8,7 +8,7 @@
     "mission": "独立総合コンサルタントとしての能力と商品を育てながら、現在の中小企業支援と業務自動化へ即転用できるAI情報を優先する。",
     "sort": "newest_then_personalized"
   },
-  "updated_at": "2026-12-16T21:04:07.559134+00:00",
+  "updated_at": "2026-12-17T05:52:30.710315+00:00",
   "item_count": 13,
   "sources": [
     {
@@ -81,7 +81,7 @@
     {
       "source_kind": "github_release",
       "source_name": "anthropics/claude-code",
-      "title": "Claude Code：v2.1.350",
+      "title": "Claude Code：v2.1.351",
       "summary": "Claude Codeの機能追加、修正、運用上の注意点に関する公式更新です。主な論点は、不具合修正・安定性に関する変更です。",
       "reason": "あなたへの使い道：Codexとの役割分担、長時間タスク、権限管理、エージェント運用の改善判断に使えます。次にすること：現在の開発手順に影響する変更だけを確認し、既存フローをむやみに変えない。",
       "category": "AI開発エージェント",
@@ -92,8 +92,8 @@
         "正式版"
       ],
       "score": 100,
-      "published_at": "2026-12-16T19:45:09Z",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.350",
+      "published_at": "2026-12-16T23:15:14Z",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.351",
       "original_excerpt": "## What's changed - Bug fixes and reliability improvements",
       "personalization_adjustment": 15,
       "personalization_matches": [
@@ -240,6 +240,31 @@
       "verdict": "最優先"
     },
     {
+      "source_kind": "github_release",
+      "source_name": "ollama/ollama",
+      "title": "Ollama：v0.40.23",
+      "summary": "MacやPC内でLLMを動かすOllamaの公式更新です。主な論点は、エージェント実行・ツール連携・ワークフロー、対応モデル・コンテキスト・トークン、不具合修正・安定性に関する変更です。",
+      "reason": "あなたへの使い道：機密性の高い文書の要約、分類、下処理を外部送信せず実行する判断材料になります。次にすること：速度、精度、メモリ使用量を匿名化データで測る。",
+      "category": "ローカルAI",
+      "tags": [
+        "Ollama",
+        "ローカルLLM",
+        "機密情報",
+        "正式版"
+      ],
+      "score": 94,
+      "published_at": "2026-12-14T20:48:44Z",
+      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.23",
+      "original_excerpt": "## Nemotron 3.5 Decision 8B NVIDIA's [nemotron-3.5-decision](https://ollama.com/library/nemotron-3.5-decision) is now supported locally in Ollama. It is NVIDIA's first open decision model. It takes text and returns choices, yes/no probabilities and scores for the questions you supply. It is a 7.2 GB…",
+      "personalization_adjustment": 7,
+      "personalization_matches": [
+        "Mac・ローカルAI・機密保持"
+      ],
+      "personalization_penalties": [],
+      "personalization_reason": "あなたとの一致：Mac・ローカルAI・機密保持",
+      "verdict": "読む価値あり"
+    },
+    {
       "source_kind": "github_commit",
       "source_name": "openai/openai-cookbook",
       "title": "OpenAI Cookbook：公式情報が更新",
@@ -384,7 +409,7 @@
         "自動化",
         "正式版"
       ],
-      "score": 96,
+      "score": 94,
       "published_at": "2026-12-08T21:30:45Z",
       "url": "https://github.com/browser-use/browser-use/releases/tag/1.0.12",
       "original_excerpt": "**Stealth browser infrastructure for AI agents.** - The action highlight is drawn with the DevTools overlay, not an element injected into the page: pages and their scripts never see it (#6611). - browser-harness 0.1.16: CLI usage events carry sizes only, background-tab screenshots on cloud browsers,…",
@@ -395,34 +420,7 @@
       ],
       "personalization_penalties": [],
       "personalization_reason": "あなたとの一致：AIエージェント実装、ブラウザ・業務自動化",
-      "verdict": "最優先"
-    },
-    {
-      "source_kind": "github_release",
-      "source_name": "ollama/ollama",
-      "title": "Ollama：v0.40.22",
-      "summary": "MacやPC内でLLMを動かすOllamaの公式更新です。主な論点は、対応モデル・コンテキスト・トークン、MCP・外部サービス連携、RAG・文書検索・知識活用に関する変更です。",
-      "reason": "あなたへの使い道：機密性の高い文書の要約、分類、下処理を外部送信せず実行する判断材料になります。次にすること：速度、精度、メモリ使用量を匿名化データで測る。",
-      "category": "ローカルAI",
-      "tags": [
-        "Ollama",
-        "ローカルLLM",
-        "機密情報",
-        "正式版"
-      ],
-      "score": 98,
-      "published_at": "2026-12-05T16:41:42Z",
-      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.22",
-      "original_excerpt": "## Conversation paging Ollama's MLX runtime now pages inactive conversations to disk and restores them when you come back. Returning to a long chat after the model was unloaded, another model was used, or Ollama restarted, picks up from the last saved checkpoint instead of reprocessing the prompt. P…",
-      "personalization_adjustment": 15,
-      "personalization_matches": [
-        "AIエージェント実装",
-        "Mac・ローカルAI・機密保持",
-        "文字起こし・文書整理・RAG"
-      ],
-      "personalization_penalties": [],
-      "personalization_reason": "あなたとの一致：AIエージェント実装、Mac・ローカルAI・機密保持、文字起こし・文書整理・RAG",
-      "verdict": "最優先"
+      "verdict": "読む価値あり"
     }
   ]
 }
