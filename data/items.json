@@ -8,7 +8,7 @@
     "mission": "独立総合コンサルタントとしての能力と商品を育てながら、現在の中小企業支援と業務自動化へ即転用できるAI情報を優先する。",
     "sort": "newest_then_personalized"
   },
-  "updated_at": "2026-12-17T05:52:30.710315+00:00",
+  "updated_at": "2026-12-17T13:05:33.123311+00:00",
   "item_count": 13,
   "sources": [
     {
@@ -80,6 +80,33 @@
   "items": [
     {
       "source_kind": "github_release",
+      "source_name": "n8n-io/n8n",
+      "title": "n8n：v2",
+      "summary": "ノーコード・ローコードで業務フローを自動化するn8nの更新です。主な論点は、エージェント実行・ツール連携・ワークフロー、不具合修正・安定性、実装例・ガイド・ドキュメントに関する変更です。",
+      "reason": "あなたへの使い道：メール、表計算、Web API、AIをつなぎ、中小企業の定型業務を自動化できます。次にすること：実案件の一工程だけを自動化し、削減時間とエラー率を測る。",
+      "category": "業務自動化",
+      "tags": [
+        "n8n",
+        "業務自動化",
+        "ワークフロー",
+        "正式版"
+      ],
+      "score": 100,
+      "published_at": "2026-12-17T08:18:35Z",
+      "url": "https://github.com/n8n-io/n8n/releases/tag/v2",
+      "original_excerpt": "## [2.50.15](https://github.com/n8n-io/n8n/compare/n8n@2.50.14...n8n@2.50.15) (2026-12-17) ### Bug Fixes * Bump @opentelemetry/resources to 2.12.1 ([#47818](https://github.com/n8n-io/n8n/issues/47818)) ([a9c1ae2](https://github.com/n8n-io/n8n/commit/a9c1ae244389921375f2321c1e1d2549b2b7ebe6)) * **cor…",
+      "personalization_adjustment": 15,
+      "personalization_matches": [
+        "中小企業支援・コンサル商品化",
+        "ブラウザ・業務自動化",
+        "失敗・回避策"
+      ],
+      "personalization_penalties": [],
+      "personalization_reason": "あなたとの一致：中小企業支援・コンサル商品化、ブラウザ・業務自動化、失敗・回避策",
+      "verdict": "最優先"
+    },
+    {
+      "source_kind": "github_release",
       "source_name": "anthropics/claude-code",
       "title": "Claude Code：v2.1.351",
       "summary": "Claude Codeの機能追加、修正、運用上の注意点に関する公式更新です。主な論点は、不具合修正・安定性に関する変更です。",
@@ -130,32 +157,6 @@
       "personalization_penalties": [],
       "personalization_reason": "あなたとの一致：一次情報",
       "verdict": "読む価値あり"
-    },
-    {
-      "source_kind": "github_release",
-      "source_name": "n8n-io/n8n",
-      "title": "n8n：v2",
-      "summary": "ノーコード・ローコードで業務フローを自動化するn8nの更新です。主な論点は、不具合修正・安定性、実装例・ガイド・ドキュメントに関する変更です。",
-      "reason": "あなたへの使い道：メール、表計算、Web API、AIをつなぎ、中小企業の定型業務を自動化できます。次にすること：実案件の一工程だけを自動化し、削減時間とエラー率を測る。",
-      "category": "業務自動化",
-      "tags": [
-        "n8n",
-        "業務自動化",
-        "ワークフロー",
-        "正式版"
-      ],
-      "score": 99,
-      "published_at": "2026-12-16T09:35:34Z",
-      "url": "https://github.com/n8n-io/n8n/releases/tag/v2",
-      "original_excerpt": "## [2.50.14](https://github.com/n8n-io/n8n/compare/n8n@2.50.13...n8n@2.50.14) (2026-12-16) <!-- This is an auto-generated description by cubic. --> <a href=\"https://cubic.dev/pr/n8n-io/n8n/pull/47787?utm_source=github\" target=\"_blank\" rel=\"noopener noreferrer\" data-no-image-dialog=\"true\"><picture><s…",
-      "personalization_adjustment": 14,
-      "personalization_matches": [
-        "中小企業支援・コンサル商品化",
-        "ブラウザ・業務自動化"
-      ],
-      "personalization_penalties": [],
-      "personalization_reason": "あなたとの一致：中小企業支援・コンサル商品化、ブラウザ・業務自動化",
-      "verdict": "最優先"
     },
     {
       "source_kind": "github_release",
